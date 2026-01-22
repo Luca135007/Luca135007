@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there, I'm Luca! 👋
 
-<!--
-**Luca135007/Luca135007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Software Engineer based in Taiwan with **15+ years of experience** managing large-scale student data infrastructures. I am now applying my deep understanding of data integrity to the world of **AI DevOps and MLOps**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ My Tech Stack Transition
+* **Core Strength:** Data Logic, SQL, System Maintenance (15 years)
+* **Currently Mastering:**
+    * 🐍 **Languages:** Python, C#
+    * 🐳 **Containerization:** Docker, Kubernetes (Learning)
+    * ☁️ **Cloud:** AWS / Azure
+    * ⚙️ **DevOps:** Git, CI/CD (GitHub Actions)
+
+#### 🎯 What I'm working on
+I am currently following a rigorous **9-month intensive DevOps roadmap** to modernize my skillset. Check out my repositories to see my progress!
+
+---
+*Looking for opportunities in Germany 🇩🇪 or Italy 🇮🇹.*
