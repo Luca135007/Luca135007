@@ -1,19 +1,16 @@
 ### Hi there, I'm Luca! 👋
 
-I am a Software Engineer based in Taiwan with **15+ years of experience** managing large-scale student data infrastructures. I am now applying my deep understanding of data integrity to the world of **AI DevOps and MLOps**.
+I am a Software Engineer based in Taiwan with **15+ years of experience** building and managing large-scale student data systems at National Taiwan University. My core stack is **C# / ASP.NET Core and Microsoft SQL Server**, and I'm now expanding into cloud-native backend development and architecture.
 
 ---
 
-#### 🛠️ My Tech Stack Transition
-* **Core Strength:** Data Logic, SQL, System Maintenance (15 years)
-* **Currently Mastering:**
-    * 🐍 **Languages:** Python, C#
-    * 🐳 **Containerization:** Docker, Kubernetes (Learning)
-    * ☁️ **Cloud:** AWS / Azure
-    * ⚙️ **DevOps:** Git, CI/CD (GitHub Actions)
+#### 🛠️ Tech Stack
+* **Core Strength:** C#, ASP.NET Core (.NET 8), SQL Server, data integrity at scale (15 years)
+* **Also working with:** Python, Entity Framework Core, Docker, GitHub Actions CI/CD
+* **Currently learning:** Kubernetes, Azure
 
 #### 🎯 What I'm working on
-I am currently following a rigorous **9-month intensive DevOps roadmap** to modernize my skillset. Check out my repositories to see my progress!
+Moving from database management toward backend development and system architecture. Check out **ModernArch** (ASP.NET Core + EF Core) and **hermas-architecture** (LLM orchestration on a single GPU) to see my progress!
 
 ---
-*Looking for opportunities in Germany 🇩🇪 or Italy 🇮🇹.*
+*Looking for backend developer opportunities in **Hamburg, Germany** 🇩🇪 — English-speaking teams welcome.*
